@@ -46,7 +46,9 @@ void add(int i1,int j1,int i2,int j2){
 	a1[i1][j1]/=abs(__gcd(a1[i1][j1],lcm));
 }
 int main(){
+	cout<<"请输入增广矩阵维数(n行m列):"<<endl;
 	cin>>n>>m;//n:how many equations m-1:how many variaties
+	cout<<"请输入增广矩阵(分数请以a/b形式输入):"<<endl;
 	for(int i=0;i<n;i++)
 		for(int j=0;j<m;j++)
 			sread(s,i,j);
@@ -83,6 +85,7 @@ int main(){
 		//lineprint();
 	}
 	lineprint();
+	cout<<"方程组求解结果:"<<endl;
 	for(int i=0;i<n;i++){
 		a2[i][m]=1;
 		for(int j=0;j<m-1;j++)add(i,m,i,j);

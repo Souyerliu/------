@@ -18,7 +18,9 @@ void lineprint(){
 	cout<<endl;
 }
 int main(){
+	cout<<"请输入增广矩阵维数(n行m列):"<<endl;
 	cin>>n>>m;//n:how many equations m-1:how many variaties
+	cout<<"请输入增广矩阵:"<<endl;
 	for(int i=0;i<n;i++)
 		for(int j=0;j<m;j++)
 			cin>>a[i][j];
@@ -53,6 +55,7 @@ int main(){
 		f=1;
 	}*/
 	lineprint();
+	cout<<"方程组求解结果:"<<endl;
 	for(int i=0;i<n;i++){
 		for(int j=0;j<m-1;j++)a[i][m]+=a[i][j];
 		for(int j=0;j<m-1;j++){

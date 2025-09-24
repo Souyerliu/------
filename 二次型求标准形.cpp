@@ -50,7 +50,9 @@ void add(int i1,int j1,int i2,int j2){
 	a1[i1][j1]/=abs(__gcd(a1[i1][j1],lcm));
 }
 int main(){
+	cout<<"请输入二次型矩阵维数n:"<<endl;
 	cin>>n;//n:the size
+	cout<<"请输入二次型矩阵:"<<endl;
 	for(int i=0;i<n;i++)
 		for(int j=0;j<n;j++)
 			sread(s,i,j);
@@ -109,7 +111,7 @@ int main(){
 	}
 	cout<<endl;
 	lineprint(0,n);
-	cout<<"The non-degenerate matrix is:"<<endl;
+	cout<<"矩阵标准形为:"<<endl;
 	lineprint(n,2*n);
 	return 0;
 }
